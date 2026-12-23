@@ -3,7 +3,7 @@
 <h3 align="center">MSC Graduated | Aspiring DevOps Engineering</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+Python+%26+DevOps+Tools;Build+Technical+Projects+and+Learning+Every+Day" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+Python+%26+DevOps+Tools;Build+Technical+Projects+&+Learning+Every+Day" />
 </p>
 
 ---
