@@ -1,6 +1,6 @@
 <!-- PROFILE HEADER -->
-<h1 align="center">Hi 👋, I'm YOUR NAME</h1>
-<h3 align="center">Computer Science Student | Aspiring Data Analyst</h3>
+<h1 align="center">Hello Everyone 👋, Its KARTHIKEYAN</h1>
+<h3 align="center">MSC Graduated | Aspiring DevOps Engineering</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+Python+%26+Data+Analytics;Building+Projects+and+Learning+Every+Day" />
@@ -39,12 +39,12 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=karthi1904&show_icons=true&theme=tokyonight" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthi1904&layout=compact&theme=tokyonight" height="180"/>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com?user=karthi1904&theme=tokyonight" />
 </p>
 
 ---
@@ -71,10 +71,10 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/karthi1904">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:keyankarthi962342@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
